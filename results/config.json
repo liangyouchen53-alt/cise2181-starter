@@ -1,0 +1,103 @@
+{
+  "categories": [
+    "tile",
+    "transistor",
+    "toothbrush"
+  ],
+  "split_seed": 42,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "image_size": 224,
+  "cache_size": 256,
+  "batch_size": 16,
+  "epochs": 30,
+  "patience": 6,
+  "target_fpr": 0.05,
+  "conditions": [
+    [
+      "scratch",
+      "none"
+    ],
+    [
+      "frozen",
+      "none"
+    ],
+    [
+      "finetune",
+      "none"
+    ],
+    [
+      "discriminative",
+      "none"
+    ],
+    [
+      "finetune",
+      "hflip"
+    ],
+    [
+      "finetune",
+      "rot90"
+    ],
+    [
+      "finetune",
+      "color"
+    ],
+    [
+      "finetune",
+      "blur"
+    ],
+    [
+      "finetune",
+      "crop"
+    ],
+    [
+      "finetune",
+      "erasing"
+    ]
+  ],
+  "modes": {
+    "scratch": [
+      false,
+      true,
+      0.001,
+      0.001
+    ],
+    "frozen": [
+      true,
+      false,
+      0.0,
+      0.001
+    ],
+    "finetune": [
+      true,
+      true,
+      0.0001,
+      0.0001
+    ],
+    "discriminative": [
+      true,
+      true,
+      0.0001,
+      0.001
+    ]
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0.05,
+  "scheduler": "CosineAnnealingLR",
+  "early_stopping": "validation loss",
+  "python": "3.12.16",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "augmentations": {
+    "none": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+    "hflip": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+    "rot90": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    RandomRot90()\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+    "color": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    ColorJitter(brightness=(0.7, 1.3), contrast=(0.7, 1.3), saturation=(0.7, 1.3), hue=(-0.05, 0.05))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+    "blur": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    GaussianBlur(kernel_size=(7, 7), sigma=(0.5, 2.5))\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+    "crop": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    RandomResizedCrop(size=(224, 224), scale=(0.4, 1.0), ratio=(0.9, 1.1), interpolation=bilinear, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+    "erasing": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n    RandomErasing(p=0.5, scale=(0.02, 0.15), ratio=(0.3, 3.3), value=0, inplace=False)\n)"
+  }
+}
