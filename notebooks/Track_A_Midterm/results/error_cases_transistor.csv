@@ -1,0 +1,7 @@
+category,path,defect_type,label,mask,split,score,kind
+transistor,D:\cise2181-starter\Datasets\mvtec_ad\transistor\test\cut_lead\004.png,cut_lead,1,D:\cise2181-starter\Datasets\mvtec_ad\transistor\ground_truth\cut_lead\004_mask.png,heldout,0.092318594,FN (missed defect)
+transistor,D:\cise2181-starter\Datasets\mvtec_ad\transistor\test\damaged_case\003.png,damaged_case,1,D:\cise2181-starter\Datasets\mvtec_ad\transistor\ground_truth\damaged_case\003_mask.png,heldout,0.13678476,FN (missed defect)
+transistor,D:\cise2181-starter\Datasets\mvtec_ad\transistor\test\bent_lead\003.png,bent_lead,1,D:\cise2181-starter\Datasets\mvtec_ad\transistor\ground_truth\bent_lead\003_mask.png,heldout,0.13787514,FN (missed defect)
+transistor,D:\cise2181-starter\Datasets\mvtec_ad\transistor\test\good\013.png,good,0,,heldout,0.36463192,FP (false alarm)
+transistor,D:\cise2181-starter\Datasets\mvtec_ad\transistor\test\good\008.png,good,0,,heldout,0.30414855,FP (false alarm)
+transistor,D:\cise2181-starter\Datasets\mvtec_ad\transistor\test\good\049.png,good,0,,heldout,0.293623,FP (false alarm)

@@ -1,7 +1,0 @@
-category,path,defect_type,label,mask,split,score,kind
-toothbrush,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\test\defective\022.png,defective,1,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\ground_truth\defective\022_mask.png,heldout,0.33878604,FN (missed defect)
-toothbrush,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\test\defective\025.png,defective,1,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\ground_truth\defective\025_mask.png,heldout,0.37420484,FN (missed defect)
-toothbrush,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\test\defective\029.png,defective,1,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\ground_truth\defective\029_mask.png,heldout,0.38651794,FN (missed defect)
-toothbrush,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\test\good\003.png,good,0,,heldout,0.75345427,FP (false alarm)
-toothbrush,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\test\good\002.png,good,0,,heldout,0.7430333,FP (false alarm)
-toothbrush,D:\cise2181-starter\Datasets\mvtec_ad\toothbrush\test\good\000.png,good,0,,heldout,0.7312107,FP (false alarm)
