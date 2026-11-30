@@ -1,0 +1,7 @@
+category,path,defect_type,label,mask,split,score,kind
+tile,D:\cise2181-starter\Datasets\mvtec_ad\tile\test\gray_stroke\001.png,gray_stroke,1,D:\cise2181-starter\Datasets\mvtec_ad\tile\ground_truth\gray_stroke\001_mask.png,heldout,0.3848677,FN (missed defect)
+tile,D:\cise2181-starter\Datasets\mvtec_ad\tile\test\gray_stroke\011.png,gray_stroke,1,D:\cise2181-starter\Datasets\mvtec_ad\tile\ground_truth\gray_stroke\011_mask.png,heldout,0.40284824,FN (missed defect)
+tile,D:\cise2181-starter\Datasets\mvtec_ad\tile\test\oil\013.png,oil,1,D:\cise2181-starter\Datasets\mvtec_ad\tile\ground_truth\oil\013_mask.png,heldout,0.4074867,FN (missed defect)
+tile,D:\cise2181-starter\Datasets\mvtec_ad\tile\test\good\003.png,good,0,,heldout,0.56838304,FP (false alarm)
+tile,D:\cise2181-starter\Datasets\mvtec_ad\tile\test\good\032.png,good,0,,heldout,0.56651497,FP (false alarm)
+tile,D:\cise2181-starter\Datasets\mvtec_ad\tile\test\good\027.png,good,0,,heldout,0.56091934,FP (false alarm)
