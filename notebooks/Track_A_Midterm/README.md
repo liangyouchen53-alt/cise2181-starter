@@ -49,7 +49,9 @@ cd '.\notebooks\Track_A_Midterm'
 
 | 想看什麼 | 本資料夾內的位置 |
 |---|---|
-| 現有 PDF | Topic10_Transfer_Learning_MVTecAD_Midterm_Track_A.pdf |
+| 四頁 IEEE 雙欄正式報告 | Track_A_IEEE.pdf |
+| IEEE 報告可編輯產生腳本（含作者／學號／隊名欄位） | build_track_a_ieee_pdf.py |
+| Notebook 匯出 PDF | Topic10_Transfer_Learning_MVTecAD_Midterm_Track_A.pdf |
 | 各類別、各條件的三個 seeds 平均及樣本標準差 | results/summary.csv |
 | 每次訓練的 AUROC、召回率、門檻與混淆矩陣 | results/all_runs.csv |
 | 資料切分、訓練 seeds、超參數、增強設定與軟體版本 | results/config.json、results/environment.json |
@@ -58,3 +60,11 @@ cd '.\notebooks\Track_A_Midterm'
 | 漏判與誤報的原圖、遮罩、Grad-CAM 與個案分數 | results/errors_類別.png、results/error_cases_類別.csv |
 
 錯誤分析圖使用無增強微調組的 seed 0，各類別最多列出三個真正漏判（FN）和三個真正誤報（FP）。整體效能請使用 summary.csv 的三個 seeds 統計。
+
+## 6. 補上作者資訊並重產 IEEE PDF
+
+開啟 `build_track_a_ieee_pdf.py`，在檔案頂部填入 `AUTHOR_NAME`、`STUDENT_ID`、`TEAM_NAME` 後，在 `notebooks/Track_A_Midterm` 資料夾執行下列 PowerShell 指令即可重新產生 `Track_A_IEEE.pdf`：
+
+~~~powershell
+uv run --with reportlab -- python build_track_a_ieee_pdf.py
+~~~
